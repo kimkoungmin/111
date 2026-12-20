@@ -6,3 +6,20 @@
 2026-12-20 | 회사명 미확인 (부산 강서구 녹산산단) | 반도체부품 생산직 (경력무관) | 미확인 | URL 미확인
 2026-12-20 | 한국마이크로소프트 | 부산 데이터센터 Critical Environment Technician 인턴 | 미확인 | URL 미확인
 2026-12-20 | 회사명 미확인 (부산 강서구) | 신입/경력 계약직, 연봉 3,400만원 이상 | 미확인 | https://www.catch.co.kr/NCS/RecruitInfoDetails/571484
+2026-12-20 | 제엠제코 (부산 기장) | 반도체장비 유지보수 설비기술 엔지니어 (경력무관, 계약 12개월 후 정규직 전환 가능) | 12/26 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55406267
+2026-12-20 | 테크로스 (부산 강서구) | 전력전자(H/W) 연구원 신입/경력 | 12/31 | https://egongmoya.letuin.com/board/11/view/2026/37629
+2026-12-20 | LS파워솔루션 부산공장 (강서구) | 전력전자 설계팀 전기설계 (신입 4년제·졸업예정 가능) | 채용시 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55631613
+2026-12-20 | 세기정밀 (부산 강서구) | 반도체 릴투릴 도금 오퍼레이터 (경력무관) | 확인 필요 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55740504
+2026-12-20 | 코세스 | 하반기 수시채용 (반도체 장비, 부산 포함) | 01/05 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55484072
+2026-12-20 | 슈나이더일렉트릭코리아 (부산 사상구) | 3상 UPS 현장 서비스 엔지니어 (신입) | 01/03 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55869417
+2026-12-20 | 슈나이더일렉트릭코리아 (부산 사상구) | BMS/EPMS 현장 서비스 엔지니어 (신입) | 12/27 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55797208
+2026-12-20 | 청우기술단 (부산 사하구) | ESS PCS A/S (신입) | 12/30 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55705992
+2026-12-20 | 지케이알 (부산 금정구) | 부설연구소 H/W 연구원 (경력무관) | 12/30 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55707172
+2026-12-20 | 럭스코 (부산 강서구) | 기술연구소 회로설계·전자제어 (경력무관) | 01/07 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55784261
+2026-12-20 | 마르센 (부산 부산진구) | 기술연구소 전기·전자연구 (경력무관) | 12/24 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55818042
+2026-12-20 | 디엠모션시스템 (부산·창원) | 방산용 전자제어 시스템 개발 (신입/경력) | 01/08 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55809963
+2026-12-20 | 대한계전 (부산 강서구) | 전력감시 SCADA 엔지니어 (신입/경력) | 01/22 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55650251
+2026-12-20 | 사람인에이치에스 대행 조선기자재 기업 (부산·창원) | 기술연구소 R&D (회로설계 포함, 경력무관) | 채용시 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55689066
+2026-12-20 | 성산브이씨씨 (부산 기장) | 각 부문 신입/경력 (H/W, S/W) | 02/14 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55844831
+2026-12-20 | 더블유에스지 (부산 기장) | 반도체 튜브 품질보증 (신입 가능) | 상시 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55795681
+2026-12-20 | 에프디씨 (김해) | 품질팀 품질검사·관리 신입/경력 | 12/25 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55666872
