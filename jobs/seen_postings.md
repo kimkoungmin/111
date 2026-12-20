@@ -23,3 +23,6 @@
 2026-12-20 | 성산브이씨씨 (부산 기장) | 각 부문 신입/경력 (H/W, S/W) | 02/14 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55844831
 2026-12-20 | 더블유에스지 (부산 기장) | 반도체 튜브 품질보증 (신입 가능) | 상시 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55795681
 2026-12-20 | 에프디씨 (김해) | 품질팀 품질검사·관리 신입/경력 | 12/25 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55666872
+2026-12-21 | 휴맥 (부산 북구 와석장터로) | 반도체·디스플레이 장비 설계 (신입, 졸업예정자 가능) | 채용시 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55581963
+2026-12-21 | 와이에스티에스 (부산 기장) | 국책 R&D 연구원 (회로설계·펌웨어·AI, 경력무관) | 01/17 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55875732
+2026-12-21 | 코센 (부산 기장) | 계측/전기 설계 (신입, 전기·전자 전공, 졸업예정자 가능) | 채용시 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55700988
