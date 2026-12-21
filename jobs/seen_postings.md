@@ -26,3 +26,5 @@
 2026-12-21 | 휴맥 (부산 북구 와석장터로) | 반도체·디스플레이 장비 설계 (신입, 졸업예정자 가능) | 채용시 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55581963
 2026-12-21 | 와이에스티에스 (부산 기장) | 국책 R&D 연구원 (회로설계·펌웨어·AI, 경력무관) | 01/17 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55875732
 2026-12-21 | 코센 (부산 기장) | 계측/전기 설계 (신입, 전기·전자 전공, 졸업예정자 가능) | 채용시 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55700988
+2026-12-22 | 트윈스타 (부산 기장) [소기업, 거래관계 확인 필요] | 전기·전자 R&D (LED 조명 회로·PCB, 신입 4년제·졸업예정 가능) | 01/20 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55892069
+2026-12-22 | 모니텍 (부산 사상구) [소기업, 거래관계 확인 필요] | SW 기술 현장 엔지니어 (C#, 계측·파형측정기 업체) | 01/18 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55617899
