@@ -28,3 +28,5 @@
 2026-12-21 | 코센 (부산 기장) | 계측/전기 설계 (신입, 전기·전자 전공, 졸업예정자 가능) | 채용시 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55700988
 2026-12-22 | 트윈스타 (부산 기장) [소기업, 거래관계 확인 필요] | 전기·전자 R&D (LED 조명 회로·PCB, 신입 4년제·졸업예정 가능) | 01/20 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55892069
 2026-12-22 | 모니텍 (부산 사상구) [소기업, 거래관계 확인 필요] | SW 기술 현장 엔지니어 (C#, 계측·파형측정기 업체) | 01/18 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55617899
+2026-12-23 | 대양계기 (부산 강서구) [소기업, 거래관계 확인 필요] | 개발팀 회로·펌웨어·PLC 설계 (신입, 4년제, 연봉 4,000만원, 토익 650/토스 IM1 필요) | 01/21 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55908007
+2026-12-23 | 회사명 비공개 (사람인에이치에스 대행, 선박용 계측·제어기기 기업) [기업 구분 확인 필요] | 기술연구소 R&D (전자회로·SW·기구) | 채용시 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55905710
