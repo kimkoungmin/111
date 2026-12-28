@@ -35,3 +35,7 @@
 2026-12-25 | 코드021 (부산 부산진구) [소기업, 거래관계 확인 필요] | 임베디드 시스템 개발자 신입 (깊이카메라·압력센서 장갑) | 01/23 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55926587
 2026-12-27 | 아이브이티코리아 (김해 진례) [소기업, 거래관계 확인 필요] | PVD 진공코팅 장비 전기제어·배선·시운전 (신입, 계약직) | 01/25 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55935090
 2026-12-28 | 창원정공 (김해 주촌) [소기업, 거래관계 확인 필요] | 기술연구소 전기장치 설계·제어(PLC) 신입/경력, 신입 3,800만원↑ | 01/27 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55904996
+2026-12-29 | 한국콩스버그마리타임 (부산 기장 정관) [대기업, 외국계 한국법인] | Supplier Technical & Test Support Engineer 신입/경력 | 01/10 | https://egongmoya.letuin.com/board/11/view/2026/38034
+2026-12-29 | 코어로보틱스 (부산 기장) [소기업, 거래관계 확인 필요] | 로봇 전장 시스템 설계·PLC·캘리브레이션 신입/경력 | 02/26 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55938747
+2026-12-29 | 아진테크 (부산 강서구 미음) [소기업, 거래관계 확인 필요] | 초고압변압기 컨트롤판넬 품질관리(QC) 경력무관 | 채용시 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55945612
+2026-12-29 | 아진테크 (부산 강서구 미음) [소기업, 거래관계 확인 필요] | 초고압변압기 컨트롤판넬 제작팀 경력무관 | 채용시 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55945685
