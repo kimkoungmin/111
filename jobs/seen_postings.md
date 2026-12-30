@@ -40,3 +40,5 @@
 2026-12-29 | 아진테크 (부산 강서구 미음) [소기업, 거래관계 확인 필요] | 초고압변압기 컨트롤판넬 품질관리(QC) 경력무관 | 채용시 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55945612
 2026-12-29 | 아진테크 (부산 강서구 미음) [소기업, 거래관계 확인 필요] | 초고압변압기 컨트롤판넬 제작팀 경력무관 | 채용시 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55945685
 2026-12-30 | 제이에스티화성 (부산 강서구 녹산) [소기업, 거래관계 확인 필요] | 반도체 밸브·피팅 생산관리/품질관리 경력무관 | 01/28 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55949117
+2026-12-31 | 엘앤지 (김해 진영) [소기업, 거래관계 확인 필요] | SMT·반도체 장비 전장배선·티칭·셋업 신입 가능, 연봉 3,750만원 | 01/18 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55963104
+2026-12-31 | 엘앤지 (김해 진영) [소기업, 거래관계 확인 필요] | SMT·반도체 장비 기구조립 신입 가능 | 01/18 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55963090
