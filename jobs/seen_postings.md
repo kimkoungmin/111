@@ -42,3 +42,4 @@
 2026-12-30 | 제이에스티화성 (부산 강서구 녹산) [소기업, 거래관계 확인 필요] | 반도체 밸브·피팅 생산관리/품질관리 경력무관 | 01/28 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55949117
 2026-12-31 | 엘앤지 (김해 진영) [소기업, 거래관계 확인 필요] | SMT·반도체 장비 전장배선·티칭·셋업 신입 가능, 연봉 3,750만원 | 01/18 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55963104
 2026-12-31 | 엘앤지 (김해 진영) [소기업, 거래관계 확인 필요] | SMT·반도체 장비 기구조립 신입 가능 | 01/18 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55963090
+2027-01-02 | 와이에스티에스 (부산 기장) [소기업, 7명, 거래관계 확인 필요] | 전기설계·HMI·PLC 설계(생산) 경력무관, 계약직 | 02/26 | https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55940105
